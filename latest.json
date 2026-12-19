@@ -7,15 +7,15 @@
     "capability_metrics_note": "The 'capability' block in derived_metrics contains durability trend (aggregate decoupling 7d/28d), efficiency factor trend (aggregate EF 7d/28d), HRRc trend (heart rate recovery 7d/28d), and TID comparison (7d vs 28d distribution drift). These measure HOW the athlete expresses fitness, not just load. Use these for coaching context alongside traditional load metrics. Durability and EF trend direction matters more than absolute values. HRRc is display only \u2014 higher = better parasympathetic recovery.",
     "readiness_decision_note": "The 'readiness_decision' block contains a pre-computed go/modify/skip recommendation with priority level (P0=safety, P1=overload, P2=fatigue, P3=green), individual signal statuses, phase-adjusted thresholds, and structured modification guidance. Use this as the baseline for pre-workout recommendations. Override with explanation in the coach note if the AI's contextual judgment disagrees.",
     "quick_stats": {
-      "total_training_hours": 22.03,
-      "total_training_formatted": "22h1m",
-      "total_activities": 8,
+      "total_training_hours": 25.2,
+      "total_training_formatted": "25h11m",
+      "total_activities": 9,
       "total_tss": 885
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-19T14:50:14.617686",
+    "last_updated": "2026-12-19T18:57:39.970559",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.77"
@@ -105,12 +105,12 @@
   "summary": {
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
-    "total_duration_decimal_hours": 22.03,
-    "total_activities": 8,
+    "total_duration_decimal_hours": 25.2,
+    "total_activities": 9,
     "by_activity_type": {
       "Ride": {
-        "duration_decimal_hours": 21.81,
-        "count": 6,
+        "duration_decimal_hours": 24.98,
+        "count": 7,
         "tss": 879,
         "distance_km": 614.2
       },
@@ -297,7 +297,7 @@
     "consistency_index": null,
     "consistency_details": {
       "planned_days": 0,
-      "completed_days": 6,
+      "completed_days": 7,
       "matched_days": 0,
       "note": "No planned workouts in period"
     },
@@ -355,12 +355,12 @@
     "p_max": 1223,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-19T14:50:14.617233",
+    "calculation_timestamp": "2026-12-19T18:57:39.970103",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
-      "activities_7d": 8,
-      "activities_28d": 40,
+      "activities_7d": 9,
+      "activities_28d": 41,
       "planned_workouts_7d": 0,
       "ftp_history_days": {
         "indoor": 0,
@@ -369,6 +369,40 @@
     }
   },
   "recent_activities": [
+    {
+      "id": "i224999711",
+      "date": "2026-12-19T17:11:00",
+      "type": "Ride",
+      "name": "Training Session",
+      "duration_hours": 3.17,
+      "distance_km": 0.0,
+      "tss": null,
+      "intensity_factor": null,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "max_speed": null,
+      "avg_pace": null,
+      "avg_temp": null,
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "work_kj": null,
+      "calories": 936,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "feel": null,
+      "rpe": null,
+      "zone_distribution": null
+    },
     {
       "id": "21389863748",
       "date": "2026-12-18T17:32:05",
@@ -862,10 +896,10 @@
     "bail_no_match": 0
   },
   "weekly_summary": {
-    "total_training_hours": 22.03,
-    "total_training_formatted": "22h1m",
+    "total_training_hours": 25.2,
+    "total_training_formatted": "25h11m",
     "total_tss": 885,
-    "activities_count": 8,
+    "activities_count": 9,
     "avg_hrv": 44.3,
     "avg_resting_hr": 44.3
   },
